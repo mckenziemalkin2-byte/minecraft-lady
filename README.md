@@ -1,5 +1,5 @@
-# Mira • Lantern Trails 1.2.0
-A Fabric companion for Minecraft Java 26.3. Mira is a 27-year-old cartographer with a copper braid, a teal coat and a fondness for impossible maps.
+# Mira • Lantern Trails 1.3.0
+A Fabric companion for Minecraft Java 26.3. Mira is a 27-year-old cartographer with a copper braid, a teal bikini with gold trim and a fondness for impossible maps.
 
 ## Start
 In Prism Launcher choose Add Instance → Import, then select Mira-Prism-26.3.zip. Use Java 25. The pack includes Fabric API and the mod. For an existing Fabric 0.20.1 instance with Fabric API 0.170.0+26.3, add just Mira-26.3.jar to its mods folder. Back up existing worlds before adding mods.
@@ -22,9 +22,15 @@ Stand on flat ground with two clear blocks on each side. /mira hug and /mira kis
 
 The mod uses the player model and skin Minecraft has loaded for you. The camera switches to third person. Move the mouse to orbit and hold Sneak to stop. Walking away, changing camera view, or taking damage also interrupts the animation. Armor, capes and held items are hidden visually during the pose. Your inventory stays intact.
 
-The interaction uses Minecraft’s rigid limbs and skin layers. Other players do not see the paired animation. The world continues running and hitboxes stay at the actual entity positions. Uneven terrain and tight rooms can cause clipping. Dates are still told through chat.
+The interaction uses Minecraft’s rigid limbs and skin layers. The world continues running and hitboxes stay at the actual entity positions. Uneven terrain and tight rooms can cause clipping. Dates are still told through chat.
 
-Travel uses straight-line following with a catch-up teleport. The mod is designed for single-player. For multiplayer, use the same mod and dependencies on the server and clients. Each player has their own companion. Dismiss her before removing the mod.
+Travel uses straight-line following with a catch-up teleport. Each player has their own companion. Dismiss her before removing the mod.
+
+## Multiplayer
+
+Install the same Mira 1.3.0 JAR and Fabric API 0.170.0+26.3 on the Fabric 26.3 server and on each client. Replace earlier versions. Restart the server and clients. The Prism ZIP is for clients. For a LAN world the host’s instance runs the server.
+
+Nearby players within 48 blocks who have both entities loaded can see hugs and kisses. For the adult interaction, observers aged 18+ must also enable /mira adult. Use /mira friends to turn it off. These are per-player settings. Nearby players joining an animation see the current pose, and only the initiating player gets a camera change. Sneaking ends the paired animation for everyone.
 
 ## Build on Windows
 Start a Minecraft 26.3 Fabric instance once in Prism Launcher with Fabric Loader 0.20.1 and Fabric API 0.170.0+26.3 installed. Use Prism's Java 25 JDK. Run ./build.ps1 in PowerShell from the source folder. Pass -Prism and -Api for custom data and Fabric API paths. The prebuilt texture is included. Run java Skin.java to regenerate Mira’s texture before rebuilding.
