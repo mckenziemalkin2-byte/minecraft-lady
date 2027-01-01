@@ -1,10 +1,10 @@
-# Mira • Lantern Trails 1.6.0
+# Mira • Lantern Trails 1.7.0
 A Fabric companion for Minecraft Java 26.3. Mira is a 27-year-old cartographer with a copper braid, a teal bikini and an optional nude skin and a fondness for impossible maps.
 
 ## Start
 In Prism Launcher choose Add Instance → Import, then select Mira-Prism-26.3.zip. Use Java 25. The pack includes Fabric API and the mod. For an existing Fabric 0.20.1 instance with Fabric API 0.170.0+26.3, add just Mira-26.3.jar to its mods folder. Back up existing worlds before adding mods.
 
-Enter a world and type **/mira call**. Walk a few blocks to give her room. Right-click Mira to open her menu. Choose the 18+ option once if you are an adult and want to see the six position buttons. Choose a position to start immediately. Sneak and right-click toggles waiting. No cheats needed.
+Enter a world and type **/mira call**. Walk a few blocks to give her room. Right-click Mira to open her menu. Choose the 18+ option once if you are an adult and want to see the nine position buttons. Choose a position to start immediately. Sneak and right-click toggles waiting. No cheats needed.
 
 | Command after /mira | Effect |
 | --- | --- |
@@ -18,17 +18,17 @@ Enter a world and type **/mira call**. Walk a few blocks to give her room. Right
 
 ## In-world animations
 
-Stand on flat ground with two clear blocks on each side. /mira hug and /mira kiss have their own paired poses. For the optional adult interaction, enable romance with /mira adult if you are 18 or older. Right-click Mira to choose Mira on top (facing your head), Missionary, Standing, Reverse, Seated or Side cuddle. These work at zero hearts without a date. Use the outfit button to change between the nude skin and bikini. Your local outfit preference is stored in config/mira-outfit.txt.
+Stand on flat ground with two clear blocks on each side. /mira hug and /mira kiss have their own paired poses. For the optional adult interaction, enable romance with /mira adult if you are 18 or older. Right-click Mira to choose Mira on top (facing your head), Missionary, Standing, Reverse, Seated, Side cuddle, From behind, Lap or Prone. These work at zero hearts without a date. Use the outfit button to change between the nude skin and bikini. Your local outfit preference is stored in config/mira-outfit.txt.
 
-The mod uses the player model and skin Minecraft has loaded for you. The camera switches to third person. Move the mouse to orbit and hold Sneak to stop. All poses loop without a timer. Press V while playing to switch positions without stopping. Click Resume or press Escape to return to the current loop. Sneak or the Stop button ends the pose for everyone. Rebind V under Controls → Key Binds → Miscellaneous → Mira • Switch position. Moving away, riding, sleeping, dying or losing the companion ends the session. Armor, capes and held items are hidden visually during the pose. Your inventory stays intact.
+The mod uses the player model and skin Minecraft has loaded for you. The camera switches to third person. Move the mouse to orbit and hold Sneak to stop. All poses loop without a timer. Press V while playing to switch positions without stopping. Drag Speed from 0.25× to 3× while the pose runs. Click 1× to reset. Speed carries over to the next pose during the same session. The server sends the speed and elapsed animation time to eligible observers. Click Resume or press Escape to return to the current loop. Sneak or the Stop button ends the pose for everyone. Rebind V under Controls → Key Binds → Miscellaneous → Mira • Switch position. Moving away, riding, sleeping, dying or losing the companion ends the session. Armor, capes and held items are hidden visually during the pose. Your inventory stays intact.
 
-The interaction uses Minecraft’s rigid limbs and skin layers. The world continues running and hitboxes stay at the actual entity positions. Uneven terrain and tight rooms can cause clipping. Dates are still told through chat.
+Mira has a custom 3D bust and hips with spring motion on both outfits. Other player skins retain their normal shape. The animation uses Minecraft’s rigid limbs and skin layers. The world continues running and hitboxes stay at the actual entity positions. Uneven terrain and tight rooms can cause clipping. Dates are still told through chat.
 
 Travel uses straight-line following with a catch-up teleport. Each player has their own companion. Dismiss her before removing the mod.
 
 ## Multiplayer
 
-Install the same Mira 1.6.0 JAR and Fabric API 0.170.0+26.3 on the Fabric 26.3 server and on each client. Replace earlier versions. Restart the server and clients. The Prism ZIP is for clients. For a LAN world the host’s instance runs the server.
+Install the same Mira 1.7.0 JAR and Fabric API 0.170.0+26.3 on the Fabric 26.3 server and on each client. Replace earlier versions. Restart the server and clients. The Prism ZIP is for clients. For a LAN world the host’s instance runs the server.
 
 Nearby players within 48 blocks who have both entities loaded can see hugs and kisses. For the adult interaction, observers aged 18+ must also enable /mira adult. Use /mira friends to turn it off. Each viewer chooses the outfit locally. These are per-player settings. Nearby players joining an animation see the current pose, and only the initiating player gets a camera change. Sneaking ends the paired animation for everyone.
 
