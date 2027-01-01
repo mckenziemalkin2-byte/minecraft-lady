@@ -1,4 +1,4 @@
-# Mira • Lantern Trails 1.7.0
+# Mira • Lantern Trails 1.8.1
 A Fabric companion for Minecraft Java 26.3. Mira is a 27-year-old cartographer with a copper braid, a teal bikini and an optional nude skin and a fondness for impossible maps.
 
 ## Start
@@ -20,15 +20,21 @@ Enter a world and type **/mira call**. Walk a few blocks to give her room. Right
 
 Stand on flat ground with two clear blocks on each side. /mira hug and /mira kiss have their own paired poses. For the optional adult interaction, enable romance with /mira adult if you are 18 or older. Right-click Mira to choose Mira on top (facing your head), Missionary, Standing, Reverse, Seated, Side cuddle, From behind, Lap or Prone. These work at zero hearts without a date. Use the outfit button to change between the nude skin and bikini. Your local outfit preference is stored in config/mira-outfit.txt.
 
-The mod uses the player model and skin Minecraft has loaded for you. The camera switches to third person. Move the mouse to orbit and hold Sneak to stop. All poses loop without a timer. Press V while playing to switch positions without stopping. Drag Speed from 0.25× to 3× while the pose runs. Click 1× to reset. Speed carries over to the next pose during the same session. The server sends the speed and elapsed animation time to eligible observers. Click Resume or press Escape to return to the current loop. Sneak or the Stop button ends the pose for everyone. Rebind V under Controls → Key Binds → Miscellaneous → Mira • Switch position. Moving away, riding, sleeping, dying or losing the companion ends the session. Armor, capes and held items are hidden visually during the pose. Your inventory stays intact.
+The mod uses the player model and skin Minecraft has loaded for you. The camera switches to third person. Press V and choose First person for the pose camera or Third person to orbit. F5 also cycles the normal camera modes. Mouse movement changes the view. Hold Sneak to stop. The pose camera hides your own head and item overlay, uses offsets for close poses and checks for walls. Extreme sizes, tight spaces and looking directly into a model can cause clipping. All poses loop without a timer. Press V while playing to switch positions without stopping. Drag Speed from 0.25× to 3× while the pose runs. Click 1× to reset. Speed carries over to the next pose during the same session. The server sends the speed and elapsed animation time to eligible observers. Click Resume or press Escape to return to the current loop. Sneak or the Stop button ends the pose for everyone. Rebind V under Controls → Key Binds → Miscellaneous → Mira • Switch position. Moving away, riding, sleeping, dying or losing the companion ends the session. Armor, capes and held items are hidden visually during the pose. Your inventory stays intact.
 
 Mira has a custom 3D bust and hips with spring motion on both outfits. Other player skins retain their normal shape. The animation uses Minecraft’s rigid limbs and skin layers. The world continues running and hitboxes stay at the actual entity positions. Uneven terrain and tight rooms can cause clipping. Dates are still told through chat.
 
 Travel uses straight-line following with a catch-up teleport. Each player has their own companion. Dismiss her before removing the mod.
 
+## Body controls
+
+While a pose is playing, press V. Outside a pose, right-click Mira and choose Body sliders. Drag Bust size, Hip size and Penis size between 50% and 180%. Bust jiggle and Hip jiggle each range from 0% (off) to 200%. Reset all restores all five defaults. The More button returns to the other actions.
+
+The server saves settings per owner and applies them again when Mira is recalled. Nearby modded clients receive updates as you adjust them. Each viewer keeps their own outfit selection. The nude outfit includes additional pixel details. An adult player attachment follows the initiating avatar only during opted-in adult poses. Its color samples the avatar's arm texture, which can vary with custom skins.
+
 ## Multiplayer
 
-Install the same Mira 1.7.0 JAR and Fabric API 0.170.0+26.3 on the Fabric 26.3 server and on each client. Replace earlier versions. Restart the server and clients. The Prism ZIP is for clients. For a LAN world the host’s instance runs the server.
+Install the same Mira 1.8.1 JAR and Fabric API 0.170.0+26.3 on the Fabric 26.3 server and on each client. Replace earlier versions. Restart the server and clients. The Prism ZIP is for clients. For a LAN world the host’s instance runs the server.
 
 Nearby players within 48 blocks who have both entities loaded can see hugs and kisses. For the adult interaction, observers aged 18+ must also enable /mira adult. Use /mira friends to turn it off. Each viewer chooses the outfit locally. These are per-player settings. Nearby players joining an animation see the current pose, and only the initiating player gets a camera change. Sneaking ends the paired animation for everyone.
 
